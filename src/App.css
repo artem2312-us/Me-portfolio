@@ -1,0 +1,314 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background: rgba(5, 5, 5, 0.5);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  color: var(--accent-primary);
+}
+
+.hero {
+  text-align: center;
+  align-items: center;
+  padding-top: 160px;
+  /* Increased to avoid overlap with fixed navbar */
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  max-width: 900px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin-bottom: 2.5rem;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-outline {
+  border: 1px solid var(--glass-border);
+  background: transparent;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: var(--glass);
+  border-color: var(--accent-primary);
+}
+
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.project-card h3 {
+  margin: 1.5rem 0 0.5rem;
+}
+
+.project-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-img-container {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  background: #1a1a2e;
+  /* Fallback color */
+}
+
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-img {
+  transform: scale(1.1);
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  font-size: 0.9rem;
+  width: fit-content;
+}
+
+.project-link:hover {
+  color: var(--accent-secondary);
+  gap: 0.8rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  padding: 4px 12px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: var(--accent-primary);
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  width: 100%;
+}
+
+.skill-cat h4 {
+  margin-bottom: 1.5rem;
+  color: var(--accent-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+}
+
+.contact-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 2rem 0 3rem;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-item .label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.glass-input {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  padding: 1rem;
+  border-radius: 12px;
+  color: white;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+textarea.glass-input {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.project-detail {
+  padding-top: 120px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.btn-back {
+  background: transparent;
+  color: var(--accent-primary);
+  border: 1px solid var(--glass-border);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn-back:hover {
+  background: var(--glass);
+  border-color: var(--accent-primary);
+}
+
+.detail-header {
+  margin-bottom: 3rem;
+}
+
+.detail-header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.detail-content {
+  align-items: start;
+}
+
+.detail-img {
+  padding: 1rem;
+}
+
+.detail-img img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.detail-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.detail-info p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.features-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.features-list li {
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.features-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent-primary);
+}
+
+.detail-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+footer {
+  padding: 4rem 10%;
+  text-align: center;
+  border-top: 1px solid var(--glass-border);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 5%;
+  }
+
+  .nav-links {
+    display: none;
+    /* In a real app we'd add a burger menu */
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
