@@ -13,6 +13,16 @@ const PROJECTS_DATA = [
     tags: ['React', 'Three.js', 'Stripe', 'Node.js'],
     features: ['Адмін-панель для керування товарами', 'Безпечні платежі', 'Адаптивний дизайн', 'Пошук з фільтрацією'],
     demoUrl: '/demo/ecommerce'
+  },
+  {
+    id: 'skycast',
+    title: "SkyCast Pro",
+    desc: "Сучасний додаток для прогнозу погоди з детальною аналітикою та погодинним прогнозом.",
+    fullDesc: "SkyCast Pro - це потужний інструмент для відстеження погодних умов у реальному часі. Проект пропонує точні прогнози, інтуїтивний інтерфейс та детальну інформацію про погоду на 5 днів вперед. Забезпечує динамічні фони відповідно до погодних умов та автоматичне визначення місцезнаходження користувача.",
+    image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&q=80&w=800",
+    tags: ['React', 'API Integration', 'CSS3', 'Responsive Design'],
+    features: ['Погодинний прогноз погоди', 'Прогноз на 5 днів з деталями', 'Автоматичне визначення локації', 'Динамічні погодні ефекти'],
+    demoUrl: 'https://beautiful-lollipop-1db09c.netlify.app/'
   }
 ];
 
@@ -120,6 +130,8 @@ function ProjectDetail() {
 
   if (!project) return <div>Проект не знайдено</div>;
 
+  const isExternal = project.demoUrl?.startsWith('http');
+
   return (
     <section className="project-detail">
       <button onClick={() => navigate(-1)} className="btn-back">
@@ -149,7 +161,11 @@ function ProjectDetail() {
 
           <div className="detail-btns" style={{ marginTop: '2rem' }}>
             {project.demoUrl ? (
-              <Link to={project.demoUrl} className="btn btn-primary">Живе Демо</Link>
+              isExternal ? (
+                <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">Живе Демо</a>
+              ) : (
+                <Link to={project.demoUrl} className="btn btn-primary">Живе Демо</Link>
+              )
             ) : (
               <button className="btn btn-primary" disabled title="Демо скоро буде">Живе Демо</button>
             )}
@@ -160,6 +176,7 @@ function ProjectDetail() {
     </section>
   );
 }
+
 
 function SkillCategory({ title, skills }) {
   return (
