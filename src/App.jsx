@@ -34,7 +34,6 @@ function Navbar() {
         <Link to="/">Головна</Link>
         <a href="#projects">Проекти</a>
         <a href="#skills">Навички</a>
-        <a href="#contact">Контакти</a>
       </div>
     </nav>
   );
@@ -52,7 +51,6 @@ function Home() {
         </p>
         <div className="hero-btns">
           <a href="#projects" className="btn btn-primary">Мої роботи</a>
-          <a href="#contact" className="btn btn-outline">Зв'язатися</a>
         </div>
       </section>
 
@@ -74,28 +72,6 @@ function Home() {
         </div>
       </section>
 
-      <section id="contact" className="contact">
-        <div className="glass-card contact-content">
-          <h2 className="section-title">Давайте <span className="gradient-text">працювати Разом</span></h2>
-          <p>Маєте ідею? Давайте перетворимо її на реальність.</p>
-          <div className="contact-info">
-            <div className="contact-item">
-              <span className="label">Email:</span>
-              <a href="mailto:artemoffice1211@gmail.com">artemoffice1211@gmail.com</a>
-            </div>
-            <div className="contact-item">
-              <span className="label">Telegram:</span>
-              <a href="https://t.me/btwzerooo" target="_blank" rel="noopener noreferrer">@btwzerooo</a>
-            </div>
-          </div>
-          <form className="contact-form">
-            <input type="text" placeholder="Ваше ім'я" className="glass-input" />
-            <input type="email" placeholder="Ваш Email" className="glass-input" />
-            <textarea placeholder="Ваше повідомлення" className="glass-input"></textarea>
-            <button type="button" className="btn btn-primary">Надіслати</button>
-          </form>
-        </div>
-      </section>
     </>
   );
 }

@@ -153,56 +153,6 @@
   font-size: 0.9rem;
 }
 
-.contact-content {
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.contact-info {
-  display: flex;
-  justify-content: center;
-  gap: 3rem;
-  margin: 2rem 0 3rem;
-}
-
-.contact-item {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.contact-item .label {
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-}
-
-.contact-form {
-  display: grid;
-  gap: 1rem;
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-.glass-input {
-  background: var(--glass);
-  border: 1px solid var(--glass-border);
-  padding: 1rem;
-  border-radius: 12px;
-  color: white;
-  width: 100%;
-  font-size: 1rem;
-}
-
-.glass-input:focus {
-  outline: none;
-  border-color: var(--accent-primary);
-}
-
-textarea.glass-input {
-  min-height: 150px;
-  resize: vertical;
-}
 
 .project-detail {
   padding-top: 120px;
@@ -307,8 +257,4 @@ footer {
     font-size: 3rem;
   }
 
-  .contact-info {
-    flex-direction: column;
-    gap: 1.5rem;
-  }
 }
